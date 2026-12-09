@@ -1027,7 +1027,9 @@ left:40.5px;
 top:14px;
 position:absolute;
 width:94px;
+
 height:16px;
+line-height:auto;
 display:flex;
 }
 .permissionnote
