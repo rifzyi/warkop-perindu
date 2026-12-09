@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beranda (Shift Ditutup) - Warkop Perindu</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: #EDE6DA;
+    font-family: Roboto, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .frame-wrap {
+    flex: 1 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 24px 8px 32px;
+  }
+  .demo-nav {
+    flex: 0 0 auto;
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+    background: #5C3B25;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px 4px;
+    padding: 10px 8px calc(10px + env(safe-area-inset-bottom));
+    box-shadow: 0 -2px 10px rgba(0,0,0,.25);
+    z-index: 10;
+  }
+  .demo-nav a {
+    color: #F7ECDD;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .demo-nav a:hover { background: rgba(255,255,255,.14); }
+  .demo-nav a.aktif { background: #965418; color: #fff; }
+  .demo-nav .nav-label {
+    width: 100%;
+    text-align: center;
+    color: #CBB79E;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 4px;
+  }
+</style>
+</head>
+<body>
+<div class="frame-wrap">
+<div style="width: 390px; height: 844px; position: relative; background: #FFFCF5; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
+    <div style="align-self: stretch; height: 56px; padding-left: 16px; padding-right: 16px; background: #5C3B25; overflow: hidden; justify-content: flex-start; align-items: center; display: inline-flex">
+      <div style="color: white; font-size: 20px; font-family: Roboto; font-weight: 700; word-wrap: break-word">Dashboard</div>
+    </div>
+    <div style="align-self: stretch; height: 716px; padding: 16px; overflow: hidden; flex-direction: column; justify-content: space-between; align-items: flex-start; display: flex">
+      <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: flex">
+        <div style="align-self: stretch; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+          <div style="flex: 1 1 0; height: 72px; padding: 12px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+            <div style="color: #706253; font-size: 12px; font-family: Roboto; font-weight: 500; letter-spacing: 0.40px; word-wrap: break-word">STATUS SHIFT</div>
+            <div style="overflow: hidden; justify-content: flex-start; align-items: center; gap: 7px; display: inline-flex">
+              <div style="width: 7px; height: 7px; position: relative; overflow: hidden">
+                <div style="width: 5.83px; height: 5.83px; left: 0.58px; top: 0.58px; position: absolute; outline: 1px #1F5D43 solid; outline-offset: -0.50px"></div>
+              </div>
+              <div style="color: #C0392B; font-size: 20px; font-family: Roboto; font-weight: 700; word-wrap: break-word">Ditutup</div>
+            </div>
+          </div>
+          <div style="flex: 1 1 0; height: 72px; padding: 12px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+            <div style="color: #706253; font-size: 12px; font-family: Roboto; font-weight: 500; letter-spacing: 0.40px; word-wrap: break-word">KAS AWAL</div>
+            <div style="overflow: hidden; justify-content: flex-start; align-items: center; gap: 7px; display: inline-flex">
+              <div style="color: #2D261F; font-size: 20px; font-family: Roboto; font-weight: 700; word-wrap: break-word">Rp 0</div>
+            </div>
+          </div>
+        </div>
+        <div style="align-self: stretch; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+          <div style="flex: 1 1 0; height: 72px; padding: 12px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+            <div style="color: #706253; font-size: 12px; font-family: Roboto; font-weight: 500; letter-spacing: 0.40px; word-wrap: break-word">PESANAN HARI INI</div>
+            <div style="overflow: hidden; justify-content: flex-start; align-items: center; gap: 7px; display: inline-flex">
+              <div style="color: #2D261F; font-size: 19px; font-family: Roboto; font-weight: 700; word-wrap: break-word">5</div>
+            </div>
+          </div>
+          <div style="flex: 1 1 0; height: 72px; padding: 12px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+            <div style="color: #706253; font-size: 12px; font-family: Roboto; font-weight: 500; letter-spacing: 0.40px; word-wrap: break-word">MENIPIS / HABIS</div>
+            <div style="overflow: hidden; justify-content: flex-start; align-items: center; gap: 7px; display: inline-flex">
+              <div style="color: #A83232; font-size: 20px; font-family: Roboto; font-weight: 700; word-wrap: break-word">3 menu</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; display: flex">
+        <div style="color: #5C3B25; font-size: 12px; font-family: Roboto; font-weight: 500; line-height: 14px; letter-spacing: 0.70px; word-wrap: break-word">CATATAN SERAH TERIMA</div>
+        <div style="align-self: stretch; height: 56px; padding-left: 12px; padding-right: 12px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; justify-content: flex-start; align-items: center; gap: 10px; display: inline-flex">
+          <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+            <div style="width: 13.33px; height: 16.67px; left: 3.33px; top: 1.67px; position: absolute; outline: 1.60px #965418 solid; outline-offset: -0.80px"></div>
+          </div>
+          <div style="flex: 1 1 0; color: #2D261F; font-size: 14px; font-family: Roboto; font-weight: 400; line-height: 18px; word-wrap: break-word">Shift siang sudah ditutup. Buka shift baru untuk mulai transaksi.</div>
+        </div>
+      </div>
+      <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; display: flex">
+        <div style="color: #5C3B25; font-size: 12px; font-family: Roboto; font-weight: 500; line-height: 14px; letter-spacing: 0.70px; word-wrap: break-word">MENU NAVIGASI</div>
+        <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: flex">
+          <div style="align-self: stretch; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+            <div style="width: 114px; height: 88px; padding: 10px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 7px; display: inline-flex">
+              <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                <div style="width: 16.70px; height: 16.63px; left: 1.71px; top: 1.71px; position: absolute; outline: 1.60px #965418 solid; outline-offset: -0.80px"></div>
+              </div>
+              <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 4px; display: flex">
+                <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">KASIR</div>
+                <div style="color: #706253; font-size: 12px; font-family: Roboto; font-weight: 400; word-wrap: break-word">Transaksi baru</div>
+              </div>
+            </div>
+            <div style="width: 114px; height: 88px; padding: 10px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 7px; display: inline-flex">
+              <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                <div style="width: 15px; height: 16.67px; left: 2.50px; top: 1.67px; position: absolute; outline: 1.60px #965418 solid; outline-offset: -0.80px"></div>
+              </div>
+              <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 4px; display: flex">
+                <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">STOK DAN MENU</div>
+                <div style="color: #706253; font-size: 12px; font-family: Roboto; font-weight: 400; word-wrap: break-word">Kelola menu</div>
+              </div>
+            </div>
+            <div style="width: 114px; height: 88px; padding: 10px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 7px; display: inline-flex">
+              <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                <div style="width: 16.67px; height: 16.67px; left: 1.67px; top: 1.67px; position: absolute; outline: 1.60px #965418 solid; outline-offset: -0.80px"></div>
+              </div>
+              <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 4px; display: flex">
+                <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">SHIFT</div>
+                <div style="color: #706253; font-size: 12px; font-family: Roboto; font-weight: 400; word-wrap: break-word">Buka / tutup</div>
+              </div>
+            </div>
+          </div>
+          <div style="align-self: stretch; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex">
+            <div style="width: 114px; height: 88px; padding: 10px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 7px; display: inline-flex">
+              <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                <div style="width: 13.33px; height: 16.67px; left: 3.33px; top: 1.66px; position: absolute; outline: 1.60px #965418 solid; outline-offset: -0.80px"></div>
+              </div>
+              <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 4px; display: flex">
+                <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">RIWAYAT</div>
+                <div style="color: #706253; font-size: 12px; font-family: Roboto; font-weight: 400; word-wrap: break-word">Transaksi</div>
+              </div>
+            </div>
+            <div style="width: 114px; height: 88px; padding: 10px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 7px; display: inline-flex">
+              <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                <div style="width: 16.67px; height: 15px; left: 1.67px; top: 2.50px; position: absolute; outline: 1.60px #965418 solid; outline-offset: -0.80px"></div>
+              </div>
+              <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 4px; display: flex">
+                <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">LAPORAN</div>
+                <div style="color: #706253; font-size: 12px; font-family: Roboto; font-weight: 400; word-wrap: break-word">Omzet</div>
+              </div>
+            </div>
+            <div style="width: 114px; height: 88px; padding: 10px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 7px; display: inline-flex">
+              <div style="width: 20px; height: 20px; position: relative; overflow: hidden">
+                <div style="width: 14.93px; height: 16.64px; left: 2.54px; top: 1.68px; position: absolute; outline: 1.60px #965418 solid; outline-offset: -0.80px"></div>
+              </div>
+              <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 4px; display: flex">
+                <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">PENGATURAN</div>
+                <div style="color: #706253; font-size: 12px; font-family: Roboto; font-weight: 400; word-wrap: break-word">Akun</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; display: flex">
+        <div style="color: #5C3B25; font-size: 12px; font-family: Roboto; font-weight: 500; line-height: 14px; letter-spacing: 0.70px; word-wrap: break-word">TRANSAKSI TERAKHIR</div>
+        <div style="align-self: stretch; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
+          <div style="align-self: stretch; height: 44px; padding-left: 12px; padding-right: 12px; overflow: hidden; justify-content: flex-start; align-items: center; gap: 8px; display: inline-flex">
+            <div style="flex: 1 1 0; color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 400; word-wrap: break-word">TRX005 - 11:45</div>
+            <div style="padding-left: 8px; padding-right: 8px; padding-top: 4px; padding-bottom: 4px; background: #FBE9C8; overflow: hidden; border-radius: 100px; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #5C3B25; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">QRIS</div>
+            </div>
+            <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 700; word-wrap: break-word">Rp 13.000</div>
+          </div>
+          <div style="align-self: stretch; height: 1px; background: #E4D8C9"></div>
+          <div style="align-self: stretch; height: 44px; padding-left: 12px; padding-right: 12px; overflow: hidden; justify-content: flex-start; align-items: center; gap: 8px; display: inline-flex">
+            <div style="flex: 1 1 0; color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 400; word-wrap: break-word">TRX004 - 11:20</div>
+            <div style="padding-left: 8px; padding-right: 8px; padding-top: 4px; padding-bottom: 4px; background: #D8EBDF; overflow: hidden; border-radius: 100px; justify-content: flex-start; align-items: flex-start; display: flex">
+              <div style="color: #1F5D43; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">Tunai</div>
+            </div>
+            <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 700; word-wrap: break-word">Rp 26.000</div>
+          </div>
+        </div>
+        <div style="align-self: stretch; height: 44px; background: #EFE3D3; overflow: hidden; border-radius: 8px; justify-content: center; align-items: center; display: inline-flex">
+          <div style="color: #5C3B25; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">LIHAT SEMUA RIWAYAT</div>
+        </div>
+      </div>
+    </div>
+    <div style="align-self: stretch; height: 72px; padding-left: 12px; padding-right: 12px; padding-top: 10px; padding-bottom: 10px; background: #FFFCF5; overflow: hidden; border-top: 1px #E4D8C9 solid; justify-content: flex-start; align-items: flex-start; gap: 6px; display: inline-flex">
+      <div style="flex: 1 1 0; height: 52px; background: #965418; overflow: hidden; border-radius: 8px; flex-direction: column; justify-content: center; align-items: center; gap: 5px; display: inline-flex">
+        <div style="width: 19px; height: 19px; position: relative; overflow: hidden">
+          <div style="width: 14.25px; height: 15.04px; left: 2.38px; top: 1.58px; position: absolute; outline: 1.70px white solid; outline-offset: -0.85px"></div>
+        </div>
+        <div style="color: white; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">Beranda</div>
+      </div>
+      <div style="flex: 1 1 0; height: 52px; background: #EFE3D3; overflow: hidden; border-radius: 8px; flex-direction: column; justify-content: center; align-items: center; gap: 5px; display: inline-flex">
+        <div style="width: 19px; height: 19px; position: relative; overflow: hidden">
+          <div style="width: 15.87px; height: 15.79px; left: 1.62px; top: 1.62px; position: absolute; outline: 1.70px #5C3B25 solid; outline-offset: -0.85px"></div>
+        </div>
+        <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">Kasir</div>
+      </div>
+      <div style="flex: 1 1 0; height: 52px; background: #EFE3D3; overflow: hidden; border-radius: 8px; flex-direction: column; justify-content: center; align-items: center; gap: 5px; display: inline-flex">
+        <div style="width: 19px; height: 19px; position: relative; overflow: hidden">
+          <div style="width: 14.25px; height: 15.83px; left: 2.38px; top: 1.58px; position: absolute; outline: 1.70px #5C3B25 solid; outline-offset: -0.85px"></div>
+        </div>
+        <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">Stok</div>
+      </div>
+      <div style="flex: 1 1 0; height: 52px; background: #EFE3D3; overflow: hidden; border-radius: 8px; flex-direction: column; justify-content: center; align-items: center; gap: 5px; display: inline-flex">
+        <div style="width: 19px; height: 19px; position: relative; overflow: hidden">
+          <div style="width: 15.83px; height: 15.83px; left: 1.58px; top: 1.58px; position: absolute; outline: 1.70px #5C3B25 solid; outline-offset: -0.85px"></div>
+        </div>
+        <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">Shift</div>
+      </div>
+      <div style="flex: 1 1 0; height: 52px; background: #EFE3D3; overflow: hidden; border-radius: 8px; flex-direction: column; justify-content: center; align-items: center; gap: 5px; display: inline-flex">
+        <div style="width: 19px; height: 19px; position: relative; overflow: hidden">
+          <div style="width: 12.67px; height: 15.84px; left: 3.17px; top: 1.58px; position: absolute; outline: 1.70px #5C3B25 solid; outline-offset: -0.85px"></div>
+        </div>
+        <div style="color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word">Riwayat</div>
+      </div>
+    </div>
+  </div>
+</div>
+<nav class="demo-nav">
+  <div class="nav-label">NAVIGASI DEMO &mdash; WARKOP PERINDU</div>
+  <a href="../beranda/" class="aktif">Beranda</a>
+  <a href="../kasir/">Kasir</a>
+  <a href="../shift/">Shift</a>
+  <a href="../stok-menu/">Stok</a>
+  <a href="../riwayat/">Riwayat</a>
+  <a href="../laporan/">Laporan</a>
+  <a href="../pengaturan/">Pengaturan</a>
+</nav>
+</body>
+</html>
