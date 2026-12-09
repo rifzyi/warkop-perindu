@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<!-- Implementasi layar Kasir aplikasi Warkop Perindu.
+     Kode ini sama dengan contoh pada BAB VI laporan final project
+     (subbab 6.5), digabung dalam satu file agar bisa dibuka
+     langsung di browser. -->
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kasir - Warkop Perindu</title>
+<style>
+body {
+  font-family: Roboto, Arial, sans-serif;
+  background-color: #FFFCF5;
+  margin: 0;
+}
+.layar {
+  max-width: 390px;
+  margin: 0 auto;
+}
+header {
+  background-color: #5C3B25;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  font-size: 20px;
+  margin: 0;
+}
+header a {
+  color: white;
+  text-decoration: none;
+}
+main {
+  padding: 16px;
+}
+button, .tombol {
+  background-color: #5C3B25;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  cursor: pointer;
+}
+.tombol-sekunder {
+  background-color: #EFE3CB;
+  color: #5C3B25;
+}
+.lebar {
+  display: block;
+}
+/* Komponen bersama */
+.kartu {
+  background-color: #F7EDDA;
+  border: 1px solid #E9DCC0;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+.label-seksi {
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: bold;
+  color: #8A6D4F;
+  margin: 18px 0 8px 0;
+}
+.baris {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+.chip {
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 12px;
+}
+.chip-hijau {
+  background-color: #D8EDDF;
+  color: #1E6B4F;
+}
+.chip-kuning {
+  background-color: #F7E3B0;
+  color: #8A6A1F;
+}
+.chip-terang {
+  background-color: #FFFCF5;
+  color: #5C3B25;
+}
+.nav-bawah {
+  display: flex;
+  gap: 6px;
+  padding: 10px 12px;
+}
+.nav-bawah a {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  background-color: #F1E6CF;
+  color: #5C3B25;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 13px;
+}
+.nav-bawah a.aktif {
+  background-color: #A85E14;
+  color: white;
+  font-weight: bold;
+}
+/* Khas layar ini */
+.grid-menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+.tile-menu {
+  background-color: #F1E6CF;
+  border: none;
+  border-radius: 10px;
+  padding: 16px 6px;
+  font-size: 13px;
+  color: #5C3B25;
+  cursor: pointer;
+}
+.total-pesanan {
+  font-size: 20px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="layar">
+<header>
+<h1>Kasir</h1>
+<span class="chip chip-terang">Shift siang</span>
+</header>
+<main>
+<p class="label-seksi">MINUMAN</p>
+<div class="grid-menu">
+<button class="tile-menu" type="button">Good Day</button>
+<button class="tile-menu" type="button">Dancow</button>
+<button class="tile-menu" type="button">Beng Beng</button>
+<button class="tile-menu" type="button">Chocolatos</button>
+<button class="tile-menu" type="button">White Koffie</button>
+<button class="tile-menu" type="button">Pop Ice</button>
+<button class="tile-menu" type="button">Milo</button>
+<button class="tile-menu" type="button">Jahe Susu</button>
+<button class="tile-menu" type="button">Kopi Susu</button>
+</div>
+<p class="label-seksi">MAKANAN</p>
+<div class="grid-menu">
+<button class="tile-menu" type="button">Mie kuah</button>
+<button class="tile-menu" type="button">Mie goreng</button>
+<button class="tile-menu" type="button">Cireng</button>
+<button class="tile-menu" type="button">Nugget</button>
+<button class="tile-menu" type="button">Sosis</button>
+<button class="tile-menu" type="button">Roti bakar</button>
+</div>
+<p class="label-seksi">PESANAN BERJALAN</p>
+<div class="kartu">
+<div class="baris">
+<span>1 x Mie kuah</span>
+<span class="chip chip-kuning">Diracik</span>
+</div>
+<div class="baris">
+<span>2 x Kopi Susu</span>
+<span class="chip chip-hijau">Menunggu</span>
+</div>
+</div>
+<p class="label-seksi">PESANAN</p>
+<div class="kartu">
+<p><strong>Belum ada item</strong><br>
+Pilih menu di atas untuk menambah pesanan</p>
+<hr>
+<div class="baris">
+<span>0 item</span>
+<span class="total-pesanan">Rp 0</span>
+</div>
+<p><a class="tombol tombol-sekunder lebar" href="pembayaran.html">BAYAR</a></p>
+</div>
+</main>
+<nav class="nav-bawah">
+<a href="beranda.html">Beranda</a>
+<a class="aktif" href="kasir.html">Kasir</a>
+<a href="stok-menu.html">Stok</a>
+<a href="shift.html">Shift</a>
+<a href="riwayat.html">Riwayat</a>
+</nav>
+</div>
+</body>
+</html>

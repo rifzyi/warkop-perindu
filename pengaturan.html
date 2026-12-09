@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<!-- Implementasi layar Pengaturan aplikasi Warkop Perindu.
+     Kode ini sama dengan contoh pada BAB VI laporan final project
+     (subbab 6.11), digabung dalam satu file agar bisa dibuka
+     langsung di browser. -->
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pengaturan - Warkop Perindu</title>
+<style>
+body {
+  font-family: Roboto, Arial, sans-serif;
+  background-color: #FFFCF5;
+  margin: 0;
+}
+.layar {
+  max-width: 390px;
+  margin: 0 auto;
+}
+header {
+  background-color: #5C3B25;
+  color: white;
+  padding: 15px;
+}
+header h1 {
+  font-size: 20px;
+  margin: 0;
+  display: inline;
+}
+header a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  margin-right: 10px;
+}
+main {
+  padding: 16px;
+}
+button, .tombol {
+  background-color: #5C3B25;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  cursor: pointer;
+}
+.tombol-sekunder {
+  background-color: #EFE3CB;
+  color: #5C3B25;
+}
+.tombol-merah {
+  background-color: #B3352C;
+}
+.lebar {
+  display: block;
+}
+/* Komponen bersama */
+.kartu {
+  background-color: #F7EDDA;
+  border: 1px solid #E9DCC0;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+.label-seksi {
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: bold;
+  color: #8A6D4F;
+  margin: 18px 0 8px 0;
+}
+.baris {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+.kolom {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #D9C9A8;
+  border-radius: 10px;
+  background-color: white;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.nav-bawah {
+  display: flex;
+  gap: 6px;
+  padding: 10px 12px;
+}
+.nav-bawah a {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  background-color: #F1E6CF;
+  color: #5C3B25;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 13px;
+}
+.nav-bawah a.aktif {
+  background-color: #A85E14;
+  color: white;
+  font-weight: bold;
+}
+/* Khas layar ini */
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+.nama-pengguna {
+  font-weight: bold;
+  margin: 0;
+}
+.peran-pengguna {
+  font-size: 13px;
+  color: #8A6D4F;
+  margin: 4px 0 0 0;
+}
+.tombol-edit {
+  background-color: #EFE3CB;
+  color: #5C3B25;
+}
+.baris-pengguna {
+  border-bottom: 1px solid #E9DCC0;
+}
+.baris-pengguna:last-child {
+  border-bottom: none;
+}
+</style>
+</head>
+<body>
+<div class="layar">
+<header>
+<a href="beranda.html">&#8249;</a>
+<h1>Pengaturan</h1>
+</header>
+<main>
+<p class="label-seksi">PENGATURAN AKUN</p>
+<form>
+<label for="nama">Nama</label>
+<input class="kolom" id="nama" type="text" value="Admin Warkop">
+<label for="username">Username</label>
+<input class="kolom" id="username" type="text" value="admin">
+<label for="password-baru">Password baru</label>
+<input class="kolom" id="password-baru" type="password" placeholder="Masukkan password baru">
+<button class="lebar" type="submit">SIMPAN PROFIL</button>
+</form>
+<p class="label-seksi">MANAJEMEN PENGGUNA (KHUSUS PEMILIK)</p>
+<div class="kartu">
+<div class="baris baris-pengguna">
+<div>
+<p class="nama-pengguna">Shope</p>
+<p class="peran-pengguna">Pegawai siang</p>
+</div>
+<button class="tombol-edit" type="button">Edit</button>
+</div>
+<div class="baris baris-pengguna">
+<div>
+<p class="nama-pengguna">Jalil</p>
+<p class="peran-pengguna">Pegawai malam</p>
+</div>
+<button class="tombol-edit" type="button">Edit</button>
+</div>
+<div class="baris baris-pengguna">
+<div>
+<p class="nama-pengguna">Karno</p>
+<p class="peran-pengguna">Pemilik</p>
+</div>
+<button class="tombol-edit" type="button">Edit</button>
+</div>
+</div>
+<p><a class="tombol tombol-sekunder lebar" href="pengaturan.html">TAMBAH PENGGUNA</a></p>
+<p><a class="tombol tombol-merah lebar" href="login.html">KELUAR</a></p>
+</main>
+<nav class="nav-bawah">
+<a href="beranda.html">Beranda</a>
+<a href="kasir.html">Kasir</a>
+<a href="stok-menu.html">Stok</a>
+<a href="shift.html">Shift</a>
+<a href="riwayat.html">Riwayat</a>
+</nav>
+</div>
+</body>
+</html>
