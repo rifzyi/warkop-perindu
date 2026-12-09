@@ -16,3 +16,8 @@ Seluruh kode berada di folder plugin-figma-to-code/ — satu file per layar. Kod
 
 ## Desain Figma
 https://www.figma.com/design/nNomT8akFqPv1MjN49lUPk/UI-UX-WARKOP-PERINDU
+
+## Versi HTML + CSS Terpisah
+Folder html-css/ berisi kode yang sama dengan styling CSS yang sudah diekstrak dari atribut inline menjadi file .css terpisah per layar; setiap file HTML terhubung ke file CSS-nya.
+
+
