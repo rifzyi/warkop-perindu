@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<!-- Implementasi layar Shift (Tutup Shift) aplikasi Warkop Perindu.
+     Kode ini sama dengan contoh pada BAB VI laporan final project
+     (subbab 6.7), digabung dalam satu file agar bisa dibuka
+     langsung di browser. -->
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tutup Shift - Warkop Perindu</title>
+<style>
+body {
+  font-family: Roboto, Arial, sans-serif;
+  background-color: #FFFCF5;
+  margin: 0;
+}
+.layar {
+  max-width: 390px;
+  margin: 0 auto;
+}
+header {
+  background-color: #5C3B25;
+  color: white;
+  padding: 15px;
+}
+header h1 {
+  font-size: 20px;
+  margin: 0;
+}
+header a {
+  color: white;
+  text-decoration: none;
+}
+main {
+  padding: 16px;
+}
+button, .tombol {
+  background-color: #5C3B25;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  cursor: pointer;
+}
+.tombol-sekunder {
+  background-color: #EFE3CB;
+  color: #5C3B25;
+}
+.lebar {
+  display: block;
+}
+/* Komponen bersama */
+.kartu {
+  background-color: #F7EDDA;
+  border: 1px solid #E9DCC0;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+.baris {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+.kolom {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #D9C9A8;
+  border-radius: 10px;
+  background-color: white;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.teks-merah {
+  color: #B3352C;
+}
+.nav-bawah {
+  display: flex;
+  gap: 6px;
+  padding: 10px 12px;
+}
+.nav-bawah a {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  background-color: #F1E6CF;
+  color: #5C3B25;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 13px;
+}
+.nav-bawah a.aktif {
+  background-color: #A85E14;
+  color: white;
+  font-weight: bold;
+}
+/* Khas layar ini */
+.grup-tab {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.grup-tab button {
+  flex: 1;
+  padding: 14px 0;
+  font-weight: bold;
+}
+.angka-kas {
+  font-size: 20px;
+  font-weight: bold;
+}
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+</style>
+</head>
+<body>
+<div class="layar">
+<header>
+<h1>Tutup Shift</h1>
+</header>
+<main>
+<div class="grup-tab">
+<button class="tombol-sekunder" type="button">BUKA SHIFT</button>
+<button type="button">TUTUP SHIFT</button>
+</div>
+<div class="kartu">
+<div class="baris">
+<span>Kas seharusnya</span>
+<span class="angka-kas">Rp 160.000</span>
+</div>
+</div>
+<label for="uang-fisik">Uang fisik di laci</label>
+<input class="kolom" id="uang-fisik" type="text" value="Rp 155.000">
+<div class="kartu">
+<div class="baris">
+<span>Selisih kas</span>
+<span class="angka-kas teks-merah">-Rp 5.000</span>
+</div>
+</div>
+<label for="catatan-shift">Catatan untuk shift berikutnya</label>
+<input class="kolom" id="catatan-shift" type="text" placeholder="Tulis catatan serah terima...">
+<p><a class="tombol lebar" href="beranda.html">TUTUP SHIFT</a></p>
+</main>
+<nav class="nav-bawah">
+<a href="beranda.html">Beranda</a>
+<a href="kasir.html">Kasir</a>
+<a href="stok-menu.html">Stok</a>
+<a class="aktif" href="shift.html">Shift</a>
+<a href="riwayat.html">Riwayat</a>
+</nav>
+</div>
+</body>
+</html>
