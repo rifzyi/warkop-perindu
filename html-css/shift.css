@@ -1,0 +1,82 @@
+/* Warkop Perindu — Layar Shift
+   CSS hasil ekstrak dari kode plugin Figma to Code:
+   seluruh styling inline (atribut style="...") dikumpulkan
+   menjadi class-class di file ini. Isi gaya sama persis. */
+
+.s1 { width: 2059px; height: 2096px; position: relative; }
+.s2 { width: 390px; height: 844px; left: 125px; top: 123px; position: absolute; background: #FFFCF5; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex; }
+.s3 { align-self: stretch; height: 56px; padding-left: 16px; padding-right: 16px; background: #5C3B25; overflow: hidden; justify-content: flex-start; align-items: center; gap: 6px; display: inline-flex; }
+.s4 { color: white; font-size: 20px; font-family: Roboto; font-weight: 700; word-wrap: break-word; }
+.s5 { align-self: stretch; height: 716px; padding: 16px; overflow: hidden; flex-direction: column; justify-content: space-between; align-items: flex-start; display: flex; }
+.s6 { align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: flex; }
+.s7 { align-self: stretch; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex; }
+.s8 { flex: 1 1 0; height: 48px; background: #5C3B25; overflow: hidden; border-radius: 8px; justify-content: center; align-items: center; display: flex; }
+.s9 { color: white; font-size: 14px; font-family: Roboto; font-weight: 500; word-wrap: break-word; }
+.s10 { flex: 1 1 0; height: 48px; background: #EFE3D3; overflow: hidden; border-radius: 8px; justify-content: center; align-items: center; display: flex; }
+.s11 { color: #5C3B25; font-size: 14px; font-family: Roboto; font-weight: 500; word-wrap: break-word; }
+.s12 { align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 8px; display: flex; }
+.s13 { align-self: stretch; color: #2D261F; font-size: 14px; font-family: Roboto; font-weight: 500; line-height: 16px; word-wrap: break-word; }
+.s14 { align-self: stretch; height: 48px; padding-left: 14px; padding-right: 14px; background: white; overflow: hidden; border-radius: 8px; outline: 1px #E4D8C9 solid; outline-offset: -1px; justify-content: flex-start; align-items: center; display: inline-flex; }
+.s15 { flex: 1 1 0; color: #2D261F; font-size: 16px; font-family: Roboto; font-weight: 700; word-wrap: break-word; }
+.s16 { align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; display: flex; }
+.s17 { align-self: stretch; color: #5C3B25; font-size: 12px; font-family: Roboto; font-weight: 500; line-height: 14px; letter-spacing: 0.70px; word-wrap: break-word; }
+.s18 { align-self: stretch; padding: 16px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex; }
+.s19 { align-self: stretch; color: #2D261F; font-size: 14px; font-family: Roboto; font-weight: 400; line-height: 20px; word-wrap: break-word; }
+.s20 { align-self: stretch; height: 56px; padding-left: 16px; padding-right: 16px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; justify-content: flex-start; align-items: center; display: inline-flex; }
+.s21 { color: #2D261F; font-size: 14px; font-family: Roboto; font-weight: 500; word-wrap: break-word; }
+.s22 { align-self: stretch; height: 52px; background: #5C3B25; overflow: hidden; border-radius: 8px; justify-content: center; align-items: center; display: inline-flex; }
+.s23 { align-self: stretch; height: 72px; padding-left: 12px; padding-right: 12px; padding-top: 10px; padding-bottom: 10px; background: #FFFCF5; overflow: hidden; border-top: 1px #E4D8C9 solid; justify-content: flex-start; align-items: flex-start; gap: 6px; display: inline-flex; }
+.s24 { flex: 1 1 0; height: 52px; background: #EFE3D3; overflow: hidden; border-radius: 8px; flex-direction: column; justify-content: center; align-items: center; gap: 5px; display: inline-flex; }
+.s25 { width: 19px; height: 19px; position: relative; overflow: hidden; }
+.s26 { width: 14.25px; height: 15.04px; left: 2.38px; top: 1.58px; position: absolute; outline: 1.70px #5C3B25 solid; outline-offset: -0.85px; }
+.s27 { color: #2D261F; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word; }
+.s28 { width: 15.86px; height: 15.79px; left: 1.62px; top: 1.62px; position: absolute; outline: 1.70px #5C3B25 solid; outline-offset: -0.85px; }
+.s29 { width: 14.25px; height: 15.83px; left: 2.38px; top: 1.58px; position: absolute; outline: 1.70px #5C3B25 solid; outline-offset: -0.85px; }
+.s30 { flex: 1 1 0; height: 52px; background: #965418; overflow: hidden; border-radius: 8px; flex-direction: column; justify-content: center; align-items: center; gap: 5px; display: inline-flex; }
+.s31 { width: 15.83px; height: 15.83px; left: 1.58px; top: 1.58px; position: absolute; outline: 1.70px white solid; outline-offset: -0.85px; }
+.s32 { color: white; font-size: 12px; font-family: Roboto; font-weight: 500; word-wrap: break-word; }
+.s33 { width: 12.67px; height: 15.84px; left: 3.17px; top: 1.58px; position: absolute; outline: 1.70px #5C3B25 solid; outline-offset: -0.85px; }
+.s34 { width: 390px; height: 844px; left: 637px; top: 122px; position: absolute; background: #FFFCF5; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex; }
+.s35 { align-self: stretch; height: 48px; overflow: hidden; justify-content: flex-start; align-items: flex-start; gap: 8px; display: inline-flex; }
+.s36 { color: #FFFCF5; font-size: 14px; font-family: Roboto; font-weight: 500; word-wrap: break-word; }
+.s37 { width: 350px; padding: 24px; left: 1156px; top: 141px; position: absolute; background: #FFFCF5; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex; }
+.s38 { align-self: stretch; overflow: hidden; justify-content: flex-start; align-items: center; gap: 8px; display: inline-flex; }
+.s39 { flex: 1 1 0; color: #2D261F; font-size: 20px; font-family: Roboto; font-weight: 700; line-height: 28px; word-wrap: break-word; }
+.s40 { align-self: stretch; color: #706253; font-size: 14px; font-family: Roboto; font-weight: 400; line-height: 19.60px; word-wrap: break-word; }
+.s41 { align-self: stretch; padding: 16px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 12px; display: flex; }
+.s42 { align-self: stretch; overflow: hidden; justify-content: space-between; align-items: center; display: inline-flex; }
+.s43 { color: #706253; font-size: 14px; font-family: Roboto; font-weight: 400; word-wrap: break-word; }
+.s44 { color: #2D261F; font-size: 14px; font-family: Roboto; font-weight: 700; word-wrap: break-word; }
+.s45 { align-self: stretch; height: 1px; background: #E4D8C9; }
+.s46 { color: #2D261F; font-size: 20px; font-family: Roboto; font-weight: 700; word-wrap: break-word; }
+.s47 { align-self: stretch; color: #2D261F; font-size: 14px; font-family: Roboto; font-weight: 400; line-height: 19.60px; word-wrap: break-word; }
+.s48 { align-self: stretch; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 12px; display: flex; }
+.s49 { align-self: stretch; height: 48px; background: #EFE3D3; overflow: hidden; border-radius: 8px; justify-content: center; align-items: center; display: inline-flex; }
+.s50 { width: 350px; padding: 24px; left: 1619px; top: 183px; position: absolute; background: #FFFCF5; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex; }
+.s51 { width: 390px; height: 844px; left: 130px; top: 1162px; position: absolute; background: #FFFCF5; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex; }
+.s52 { align-self: stretch; height: 72px; padding-left: 16px; padding-right: 16px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; justify-content: space-between; align-items: center; display: inline-flex; }
+.s53 { color: #2D261F; font-size: 14px; font-family: Roboto; font-weight: 400; word-wrap: break-word; }
+.s54 { align-self: stretch; height: 56px; padding-left: 16px; padding-right: 16px; background: #F7ECDD; overflow: hidden; border-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; justify-content: space-between; align-items: center; display: inline-flex; }
+.s55 { color: #A83232; font-size: 20px; font-family: Roboto; font-weight: 700; word-wrap: break-word; }
+.s56 { flex: 1 1 0; color: #706253; font-size: 14px; font-family: Roboto; font-weight: 400; word-wrap: break-word; }
+.s57 { width: 390px; padding-top: 12px; padding-bottom: 24px; padding-left: 24px; padding-right: 24px; left: 628px; top: 1134px; position: absolute; background: #FFFCF5; overflow: hidden; border-top-left-radius: 12px; border-top-right-radius: 12px; outline: 1px #E4D8C9 solid; outline-offset: -1px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 16px; display: inline-flex; }
+.s58 { align-self: stretch; overflow: hidden; justify-content: center; align-items: flex-start; display: inline-flex; }
+.s59 { width: 40px; height: 4px; background: #E4D8C9; border-radius: 100px; }
+.s60 { width: 44px; height: 44px; overflow: hidden; justify-content: center; align-items: center; display: flex; }
+.s61 { color: #706253; font-size: 24px; font-family: Roboto; font-weight: 400; word-wrap: break-word; }
+.s62 { align-self: stretch; color: #706253; font-size: 12px; font-family: Roboto; font-weight: 400; line-height: 16.80px; word-wrap: break-word; }
+.s63 { align-self: stretch; padding: 12px; background: #F3D6D6; overflow: hidden; border-radius: 8px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 4px; display: flex; }
+.s64 { align-self: stretch; color: #A83232; font-size: 14px; font-family: Roboto; font-weight: 500; line-height: 19.60px; word-wrap: break-word; }
+.s65 { align-self: stretch; color: #A83232; font-size: 14px; font-family: Roboto; font-weight: 400; line-height: 19.60px; word-wrap: break-word; }
+.s66 { width: 390px; height: 844px; left: 1106px; top: 1119px; position: absolute; background: #FFFCF5; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex; }
+.s67 { flex: 1 1 0; color: white; font-size: 20px; font-family: Roboto; font-weight: 700; word-wrap: break-word; }
+.s68 { align-self: stretch; height: 716px; padding: 16px; position: relative; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 24px; display: flex; }
+.s69 { align-self: stretch; padding-top: 16px; padding-bottom: 8px; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: center; gap: 12px; display: flex; }
+.s70 { width: 56px; height: 56px; background: #D8EBDF; overflow: hidden; border-radius: 100px; justify-content: center; align-items: center; display: inline-flex; }
+.s71 { color: #1F5D43; font-size: 28px; font-family: Roboto; font-weight: 700; word-wrap: break-word; }
+.s72 { align-self: stretch; text-align: center; color: #2D261F; font-size: 24px; font-family: Roboto; font-weight: 700; line-height: 33.60px; word-wrap: break-word; }
+.s73 { align-self: stretch; text-align: center; color: #706253; font-size: 14px; font-family: Roboto; font-weight: 400; line-height: 19.60px; word-wrap: break-word; }
+.s74 { align-self: stretch; padding: 12px; background: #FBE9C8; overflow: hidden; border-radius: 8px; flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 4px; display: flex; }
+.s75 { align-self: stretch; color: #5C3B25; font-size: 14px; font-family: Roboto; font-weight: 500; line-height: 19.60px; word-wrap: break-word; }
+.s76 { align-self: stretch; color: #5C3B25; font-size: 14px; font-family: Roboto; font-weight: 400; line-height: 19.60px; word-wrap: break-word; }
+.s77 { width: 358px; left: 16px; top: 648px; position: absolute; overflow: hidden; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex; }
