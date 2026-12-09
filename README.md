@@ -1,16 +1,17 @@
-# Warkop Perindu — Kode HTML & CSS Antarmuka
+# Warkop Perindu — Source Code Lengkap (Figma to Code)
 
-Kode HTML & CSS hasil implementasi desain antarmuka aplikasi kasir dan rekap shift Warkop Perindu (Final Project mata kuliah Interaksi Antarmuka dan Pengalaman Pengguna). Setiap file adalah satu layar aplikasi dengan CSS yang menyatu di dalam file-nya, dan antar halaman saling terhubung mengikuti alur prototipe.
+Source code lengkap hasil generate plugin Figma to Code dari desain antarmuka aplikasi kasir dan rekap shift Warkop Perindu (Final Project mata kuliah Interaksi Antarmuka dan Pengalaman Pengguna).
 
-## Daftar File
-- login.html — Layar Masuk
+Seluruh kode berada di folder plugin-figma-to-code/ — satu file per layar. Kode ini adalah keluaran plugin: HTML dengan styling CSS yang tertulis inline pada setiap elemen (atribut style="..."), sesuai hasil generate dari desain Figma.
+
+## Daftar File (folder plugin-figma-to-code/)
+- masuk.html — Layar Masuk
 - beranda.html — Layar Beranda
 - kasir.html — Layar Kasir
 - pembayaran.html — Layar Pembayaran
 - shift.html — Layar Shift
 - stok-menu.html — Layar Stok & Menu
-- riwayat.html — Layar Riwayat
-- laporan.html — Layar Laporan
+- riwayat.html — Layar Riwayat & Laporan
 - pengaturan.html — Layar Pengaturan
 
 ## Desain Figma
